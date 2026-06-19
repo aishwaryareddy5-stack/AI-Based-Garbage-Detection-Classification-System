@@ -1,0 +1,65 @@
+[
+  {
+    "id": "3ee286af",
+    "timestamp": "2026-06-19 15:30:21",
+    "class_name": "Organic",
+    "confidence": 58.79,
+    "filename": "607837ff05f041d7bace216e08a1e365_cmp.jpg"
+  },
+  {
+    "id": "2c90d4f3",
+    "timestamp": "2026-06-19 15:21:41",
+    "class_name": "Plastic",
+    "confidence": 62.42,
+    "filename": "55f8f5d46ac74940a773af115b6fb053_PLASTIC1.jpg"
+  },
+  {
+    "id": "af14c1fb",
+    "timestamp": "2026-06-19 15:18:22",
+    "class_name": "Paper",
+    "confidence": 50.98,
+    "filename": "28b38ca28a5d48fc861a608fb4791beb_PLASTIC.webp"
+  },
+  {
+    "id": "4691c8f9",
+    "timestamp": "2026-06-19 15:09:11",
+    "class_name": "Glass",
+    "confidence": 37.26,
+    "filename": "50606840264e470c9b065a30db59332c_PLASTIC.webp"
+  },
+  {
+    "id": "29c4567b",
+    "timestamp": "2026-06-19 15:09:05",
+    "class_name": "Glass",
+    "confidence": 26.61,
+    "filename": "cdd6fcbc27d24e1d91709ebcd0effd0d_PLASTIC.webp"
+  },
+  {
+    "id": "ce8a1a23",
+    "timestamp": "2026-06-19 15:09:00",
+    "class_name": "Metal",
+    "confidence": 30.36,
+    "filename": "865384a90a2d4556b849b19e9413ba92_PLASTIC.webp"
+  },
+  {
+    "id": "f76a16bb",
+    "timestamp": "2026-06-19 15:08:50",
+    "class_name": "Paper",
+    "confidence": 42.86,
+    "filename": "2dcf7f9a4bc041e9b759ec0999057b32_PLASTIC.webp"
+  },
+  {
+    "id": "90c1a5de",
+    "timestamp": "2026-06-19 15:06:54",
+    "class_name": "Organic",
+    "confidence": 53.24,
+    "filename": "9a31e0bb748548bbbb94d7d8cb827d38_kitten.png"
+  },
+  {
+    "id": "ebd9ffda",
+    "timestamp": "2026-06-19 15:06:29",
+    "class_name": "Plastic",
+    "confidence": 65.81,
+    "filename": "dd05f1c958e442d190d2042931e14be8_PLASTIC.webp"
+  }
+]
