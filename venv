@@ -1,0 +1,9 @@
+home = C:\Users\MYPC\AppData\Local\Programs\Python\Python311
+include-system-site-packages = false
+version = 3.11.9
+executable = C:\Users\MYPC\AppData\Local\Programs\Python\Python311\python.exe
+command = C:\Users\MYPC\AppData\Local\Programs\Python\Python311\python.exe -m venv C:\Users\MYPC\Downloads\Garbage-Detection-System\Garbage-Detection-System\venvhome = C:\Users\MYPC\AppData\Local\Programs\Python\Python311
+include-system-site-packages = false
+version = 3.11.9
+executable = C:\Users\MYPC\AppData\Local\Programs\Python\Python311\python.exe
+command = C:\Users\MYPC\AppData\Local\Programs\Python\Python311\python.exe -m venv C:\Users\MYPC\Downloads\Garbage-Detection-System\Garbage-Detection-System\venv
